@@ -1,2 +1,1 @@
-# mg-star-store
-https://mg-star-store-pws2re4di-mohitkushwaha4598-png.vercel.app
+https://mg-star-store-gqqv7zhu0-mohitkushwaha4598-png.vercel.app
